@@ -161,10 +161,18 @@
         }
         .info-item {
             display: flex;
-            align-items: flex-start;
+            align-items: center; 
             gap: 16px;
             margin-bottom: 24px;
         }
+        .info-item img {
+            width: 32px !important; 
+            height: 32px !important;
+            object-fit: contain;
+            flex-shrink: 0; 
+            display: flex;
+        }
+        .info-icon { display: none; } 
         .info-icon {
             width: 44px;
             height: 44px;
@@ -202,10 +210,14 @@
             color: #1a1a1a;
             margin-bottom: 14px;
         }
-        .reseaux-icons {
+        .reseau-btn img {
+            width: 22px !important; 
+            height: 22px !important;
+            object-fit: contain;
+            transition: transform 0.3s ease;
             display: flex;
-            gap: 12px;
         }
+        .reseaux-icons { display: flex; gap: 12px; }
         .reseau-btn {
             width: 40px;
             height: 40px;
@@ -464,7 +476,7 @@
                 ou simplement l'envie de partager votre expérience de ce beau pays, écrivez-nous !</p>
 
                 <div class="info-item">
-                    <div class="info-icon">📍</div>
+                    <img src="images/icônes/localisation.png" alt="Localisation" width="56" height="56">
                     <div class="info-text">
                         <h4>Localisation</h4>
                         <p>Porto-Novo, Bénin<br>Afrique de l'Ouest</p>
@@ -472,33 +484,36 @@
                 </div>
 
                 <div class="info-item">
-                    <div class="info-icon">✉️</div>
+                    <img src="images/icônes/email.png" alt="Email" width="56" height="56">
                     <div class="info-text">
                         <h4>Email</h4>
-                        <p>idayatholaogou@gmail.com</p>
+                        <p><a href="mailto:idayatholaogou@gmail.com">idayatholaogou@gmail.com</a></p>
                     </div>
                 </div>
 
                 <div class="info-item">
-                    <div class="info-icon">🌍</div>
+                    <img src="images/icônes/github.png" alt="GitHub" width="56" height="56">
                     <div class="info-text">
-                        <h4>Site web</h4>
-                        <p>www.benindecouverte.com</p>
+                        <h4>GitHub</h4>
+                        <p><a href="https://github.com/idayatholaogou-droid" target="_blank" rel="noopener">github.com/idayatholaogou-droid</a></p>
                     </div>
                 </div>
 
                <div class="reseaux">
     <h4>Suivez-nous</h4>
     <div class="reseaux-icons">
-        <a href="https://wa.me/2290147932283" class="reseau-btn" target="_blank" title="WhatsApp">
-            📱
-        </a>
-        <a href="https://www.linkedin.com/in/IdayathOlaogou" class="reseau-btn" target="_blank" title="LinkedIn">
-            💼
-        </a>
-        <a href="+2290146898851"  class="reseau-btn" target="_blank" title="Numéro de Téléphone">
-             📞
-        </a>
+        <a href="https://wa.me/2290147932283" class="reseau-btn" target="_blank" rel="noopener" title="WhatsApp">
+              <img src="images/icônes/whatsapp.png" alt="WhatsApp" width="56" height="56">
+            </a>
+            <a href="https://www.linkedin.com/in/IdayathOlaogou" class="reseau-btn" target="_blank" rel="noopener" title="LinkedIn">
+              <img src="images/icônes/linkedin.png" alt="LinkedIn" width="56" height="56">
+            </a>
+            <a href="https://github.com/idayatholaogou-droid" class="reseau-btn" target="_blank" rel="noopener" title="GitHub">
+              <img src="images/icônes/github.png" alt="GitHub" width="56" height="56">
+            </a>
+            <a href="tel:+2290146898851" class="reseau-btn" title="Numéro de téléphone">
+              <img src="images/icônes/telephone.png" alt="Téléphone" width="56" height="56">
+            </a>
     </div>
 </div>
             </div>
